@@ -1,0 +1,74 @@
+/* Coffee accent layer — sits on top of the Wanted DS tokens.
+   Primary actions stay Wanted-blue; coffee tones add warmth to
+   surfaces, recipe art, and the taste viz. */
+:root {
+  --coffee-espresso: #2a1b12;   /* near-black bean */
+  --coffee-roast:    #4a2f1e;   /* dark roast brown */
+  --coffee-bean:     #6f4a2f;   /* medium roast */
+  --coffee-caramel:  #b56b3d;   /* caramel / body */
+  --coffee-crema:    #d7a76b;   /* crema highlight */
+  --coffee-cream:    #f4ece1;   /* latte foam surface */
+  --coffee-cream-2:  #efe3d3;   /* slightly deeper foam */
+  --coffee-line:     rgba(111,74,47,0.16);
+
+  /* taste-axis hues for the pentagon */
+  --taste-sweet:  #d99a3d;  /* 단맛 */
+  --taste-acid:   #e0b500;  /* 신맛 — actually use a citrus */
+  --taste-bitter: #6f4a2f;  /* 쓴맛 */
+  --taste-body:   #b56b3d;  /* 바디감 */
+  --taste-clean:  #2f9e8f;  /* 클린컵 */
+}
+
+* { box-sizing: border-box; }
+
+/* App-level reset inside the device — Pretendard everywhere */
+.bw-app {
+  font-family: var(--font-ui);
+  color: var(--label-normal);
+  height: 100%;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+.bw-app *::-webkit-scrollbar { width: 0; height: 0; }
+
+/* a soft hairline used across app cards */
+.bw-hair { box-shadow: var(--border-inset-neutral); }
+
+@keyframes bwFadeUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes bwPop {
+  0%   { transform: scale(0.6); opacity: 0; }
+  60%  { transform: scale(1.12); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+@keyframes bwPulseRing {
+  0%   { transform: scale(0.9); opacity: 0.55; }
+  100% { transform: scale(1.5); opacity: 0; }
+}
+@keyframes bwFlash {
+  0%, 100% { opacity: 0; }
+  50%      { opacity: 1; }
+}
+@keyframes bwSheen {
+  from { background-position: -120% 0; }
+  to   { background-position: 220% 0; }
+}
+@keyframes bwFade {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes bwSheetUp {
+  from { transform: translateY(100%); }
+  to   { transform: translateY(0); }
+}
+@keyframes bwScan {
+  0%   { top: 8%; }
+  100% { top: 88%; }
+}
+.bw-screen-enter { animation: bwFadeUp 0.34s cubic-bezier(0.2,0.7,0.3,1) both; }
+
+/* tap feedback for any pressable */
+.bw-press { transition: transform 0.12s var(--ease-standard), background-color 0.12s var(--ease-standard), box-shadow 0.15s var(--ease-standard); cursor: pointer; -webkit-tap-highlight-color: transparent; user-select: none; }
+.bw-press:active { transform: scale(0.97); }

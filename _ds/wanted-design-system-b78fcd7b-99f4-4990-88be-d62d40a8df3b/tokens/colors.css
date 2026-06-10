@@ -1,0 +1,134 @@
+/* ============================================================
+   Wanted Design System — Color
+   Two layers:
+   1. ATOMIC palette  (--blue-50, --cool-neutral-10 …) — raw hues
+   2. SEMANTIC aliases (--primary-normal, --label-normal …) — use these
+      in components. Light mode only here; the source system also ships a
+      dark theme (see readme).
+   Values transcribed from the Wanted "Color/Atomic" + "Color/Semantic"
+   Figma variable collections.
+   ============================================================ */
+:root {
+  /* ---------- Common ---------- */
+  --common-100: rgb(255, 255, 255);
+  --common-0: rgb(0, 0, 0);
+
+  /* ---------- Blue (Primary hue) ---------- */
+  --blue-99: rgb(247, 251, 255);
+  --blue-95: rgb(234, 242, 254);
+  --blue-90: rgb(201, 222, 254);
+  --blue-80: rgb(158, 197, 255);
+  --blue-70: rgb(105, 165, 255);
+  --blue-60: rgb(51, 133, 255);
+  --blue-55: rgb(26, 117, 255);
+  --blue-50: rgb(0, 102, 255);   /* brand primary */
+  --blue-45: rgb(0, 94, 235);
+  --blue-40: rgb(0, 84, 209);
+  --blue-30: rgb(0, 62, 156);
+  --blue-20: rgb(0, 41, 102);
+  --blue-10: rgb(0, 21, 54);
+
+  /* ---------- Cool Neutral (greys) ---------- */
+  --cool-neutral-99: rgb(247, 247, 248);
+  --cool-neutral-98: rgb(244, 244, 245);
+  --cool-neutral-97: rgb(234, 235, 236);
+  --cool-neutral-96: rgb(225, 226, 228);
+  --cool-neutral-95: rgb(219, 220, 223);
+  --cool-neutral-90: rgb(194, 196, 200);
+  --cool-neutral-80: rgb(174, 176, 182);
+  --cool-neutral-70: rgb(152, 155, 162);
+  --cool-neutral-60: rgb(135, 138, 147);
+  --cool-neutral-50: rgb(112, 115, 124);   /* the system grey */
+  --cool-neutral-40: rgb(90, 92, 99);
+  --cool-neutral-30: rgb(70, 71, 76);
+  --cool-neutral-25: rgb(55, 56, 60);
+  --cool-neutral-22: rgb(46, 47, 51);
+  --cool-neutral-17: rgb(33, 34, 37);
+  --cool-neutral-15: rgb(27, 28, 30);
+  --cool-neutral-10: rgb(23, 23, 25);
+  --cool-neutral-5: rgb(15, 15, 16);
+
+  /* ---------- Accent hues ---------- */
+  --green-50: rgb(0, 191, 64);     /* positive */
+  --green-40: rgb(0, 153, 51);
+  --green-95: rgb(223, 255, 232);
+  --red-50: rgb(255, 66, 66);      /* negative */
+  --red-40: rgb(229, 0, 0);
+  --red-95: rgb(255, 235, 235);
+  --orange-50: rgb(255, 142, 0);   /* cautionary */
+  --orange-39: rgb(204, 110, 0);
+  --orange-95: rgb(255, 240, 222);
+  --purple-50: rgb(151, 71, 255);  /* brand accent / gradient */
+  --purple-40: rgb(124, 48, 222);
+  --purple-95: rgb(249, 237, 255);
+  --violet-50: rgb(101, 65, 242);
+  --cyan-40: rgb(0, 152, 178);
+  --cyan-50: rgb(0, 191, 178);
+  --pink-46: rgb(240, 50, 150);
+
+  /* ---------- Brand gradient (the Wanted symbol) ---------- */
+  --gradient-wanted: linear-gradient(115deg, rgb(0, 102, 255) 0%, rgb(151, 71, 255) 45%, rgb(255, 110, 90) 100%); /* @kind other */
+
+  /* ============================================================
+     SEMANTIC — use these in components
+     ============================================================ */
+
+  /* Label (text) — opacity-based on a near-black base */
+  --label-strong: var(--common-0);
+  --label-normal: rgb(23, 23, 23);
+  --label-neutral: rgba(46, 47, 51, 0.88);
+  --label-alternative: rgba(55, 56, 60, 0.61);
+  --label-assistive: rgba(55, 56, 60, 0.28);
+  --label-disable: rgba(55, 56, 60, 0.16);
+
+  /* Primary */
+  --primary-normal: var(--blue-50);
+  --primary-strong: var(--blue-45);
+  --primary-heavy: var(--blue-40);
+
+  /* Background */
+  --background-normal: var(--common-100);
+  --background-alternative: var(--cool-neutral-99);
+  --background-elevated: var(--common-100);
+
+  /* Line (border) — translucent grey */
+  --line-alternative: rgba(112, 115, 124, 0.08);
+  --line-neutral: rgba(112, 115, 124, 0.16);
+  --line-normal: rgba(112, 115, 124, 0.22);
+  --line-strong: rgba(112, 115, 124, 0.52);
+  --line-solid-normal: var(--cool-neutral-96);
+
+  /* Fill (subtle surfaces) */
+  --fill-alternative: rgba(112, 115, 124, 0.05);
+  --fill-normal: rgba(112, 115, 124, 0.08);
+  --fill-strong: rgba(112, 115, 124, 0.16);
+
+  /* Status */
+  --status-positive: var(--green-50);
+  --status-negative: var(--red-50);
+  --status-cautionary: var(--orange-50);
+
+  /* Inverse (for dark surfaces / tooltips / toasts) */
+  --inverse-background: var(--cool-neutral-15);
+  --inverse-label: var(--cool-neutral-99);
+  --inverse-primary: var(--blue-60);
+
+  /* Interaction */
+  --interaction-disable: var(--cool-neutral-98);
+  --interaction-inactive: var(--cool-neutral-70);
+
+  /* Accent foregrounds (used in tags/badges) */
+  --accent-blue: var(--blue-45);
+  --accent-purple: var(--purple-40);
+  --accent-green: var(--green-40);
+  --accent-red: var(--red-40);
+  --accent-orange: var(--orange-39);
+  --accent-cyan: var(--cyan-40);
+
+  /* Accent backgrounds */
+  --accent-bg-blue: var(--blue-95);
+  --accent-bg-purple: var(--purple-95);
+  --accent-bg-green: var(--green-95);
+  --accent-bg-red: var(--red-95);
+  --accent-bg-orange: var(--orange-95);
+}

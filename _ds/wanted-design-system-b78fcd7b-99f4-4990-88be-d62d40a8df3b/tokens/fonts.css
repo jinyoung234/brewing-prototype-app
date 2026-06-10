@@ -1,0 +1,34 @@
+/* ============================================================
+   Wanted Design System — Webfonts
+   - Pretendard JP : primary UI / body typeface (used across all product
+     components in the source Figma). Open-source, CJK-complete.
+   - Wanted Sans   : Wanted's proprietary brand typeface, used for the
+     logotype and large brand/marketing display. Open-source on GitHub.
+   Both are loaded from jsDelivr (the canonical distributions). Swap the
+   src to self-hosted .woff2 binaries for production if preferred.
+   ============================================================ */
+
+/* ---- Pretendard (Variable) ---- */
+@font-face {
+  font-family: "Pretendard JP";
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+  src: url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/woff2/PretendardJPVariable.woff2") format("woff2-variations");
+}
+@font-face {
+  font-family: "Pretendard";
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+  src: url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/woff2/PretendardVariable.woff2") format("woff2-variations");
+}
+
+/* ---- Wanted Sans (Variable) — brand display ---- */
+@font-face {
+  font-family: "Wanted Sans";
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+  src: url("https://cdn.jsdelivr.net/gh/wanteddev/wanted-sans@v1.0.3/packages/wanted-sans/fonts/webfonts/variable/split/WantedSansVariable.woff2") format("woff2-variations");
+}

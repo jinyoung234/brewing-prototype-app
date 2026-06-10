@@ -1,0 +1,6 @@
+/* Wanted Design System — global entry point.
+   Consumers link THIS file only. Imports reach every token + font-face. */
+@import "./tokens/fonts.css";
+@import "./tokens/colors.css";
+@import "./tokens/typography.css";
+@import "./tokens/spacing.css";
